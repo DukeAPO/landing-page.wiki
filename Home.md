@@ -3,7 +3,7 @@
 
 ## Communication
 
-Most questions you can just ask over Facebook Messenger or in the GroupMe. During the school year we might have in-person meetings and during the summer, occasional Google Hangouts.
+You can ask most questions just over Facebook Messenger or in the GroupMe. During the school year we might have in-person meetings and during the summer, occasional Google Hangouts.
 
 ### GitHub account
 The main thing you'll need is a GitHub.com account. GitHub basically stores the code for a project so that multiple people can work on it at the same time. Once you create an account, I can add you to this repository (a "repo" or repository is just a collection of code for a project) so that you can contribute.
