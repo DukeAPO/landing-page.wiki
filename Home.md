@@ -12,7 +12,7 @@ The main thing you'll need is a GitHub.com account. GitHub basically stores the 
 
 We'll create and track tasks by creating **Issues** within the GitHub repo. Here's an example:
 
-![](http://imgur.com/WHID5BA)
+![](http://i.imgur.com/WHID5BA.png)
 
 It's really just a To-Do task but you can assign it to a person, add comments, descriptions, etc.
 Whenever you finish a task, you can mark it as "Closed". 
