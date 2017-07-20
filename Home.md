@@ -25,7 +25,7 @@ Whenever you finish a task, you can mark it as "Closed".
 ## Writing Code
 
 ### Terminal (on Macs)
-So if you open up the application called "Terminal" on your computer it will give you the very foreign looking command line which will let you type in commands. It takes getting used to, but it allows you to do some much more with your computer.
+So if you open up the application called "Terminal" on your computer it will give you the very foreign looking command line which will let you type in commands. It takes getting used to, but it allows you to do some much more with your computer. If you're using Windows, talk to me and I'll figure out what you should use instead.
 
 ### Git
 Git is a "version control" tool. Basically, it lets you save your work and share it, but also be able to go back to previous "save files", kinda like a video game. If you have a Mac, you should have Git already. 
