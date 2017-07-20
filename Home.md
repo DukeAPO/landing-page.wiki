@@ -8,7 +8,7 @@ You can ask most questions just over Facebook Messenger or in the GroupMe. Durin
 ### GitHub account
 The main thing you'll need is a GitHub.com account. GitHub basically stores the code for a project so that multiple people can work on it at the same time. Once you create an account, I can add you to this repository (a "repo" or repository is just a collection of code for a project) so that you can contribute.
 
-## Tasks
+## Assigning and Completing Tasks
 
 We'll create and track tasks by creating **Issues** within the GitHub repo. Here's an example:
 
