@@ -1,6 +1,11 @@
 # Getting Started
 > This is a quick overview of the different tools and apps we'll use
 
+Everyone should go ahead and make sure they have the following:
+* GitHub account (see below)
+
+Everything else is good to be aware of, but you might not need it.
+
 ## Communication
 
 You can ask most questions just over Facebook Messenger or in the GroupMe. During the school year we might have in-person meetings and during the summer, occasional Google Hangouts.
