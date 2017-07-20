@@ -33,5 +33,7 @@ To edit code, you'll want a text editor. Any will do, but one of my favorites is
 ### Sketch
 Sketch is a great program (but a Mac exclusive) that lets you design user interfaces really easily. You can download a trial or get it for $49.5 with a student discount. I already bought it so people can use my computer during the school year.
 
+![sketch](http://i.imgur.com/SfgN3zU.png)
+
 ### Illustrator and Photoshop
 These are free from Duke and we'll use them to create icons, resize pictures, etc. 
